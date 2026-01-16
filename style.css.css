@@ -1,0 +1,168 @@
+div {
+  border: 1px solid black; /* Чтобы границы были видны */
+  margin: 5px; /* Чтобы было расстояние между элементами */
+  padding: 5px;
+}
+
+.block {
+  display: block;
+}
+
+.inline {
+  display: inline;
+}
+
+.flex {
+  display: flex;
+  /* Добавил свойства flex, чтобы показать его работу
+     В данном случае - выравнивание по горизонтали */
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+border: 1px solid black;
+  margin: 5px;
+  padding: 5px;
+  display: flex;
+}
+
+.item{
+  background-color: lightblue;
+  margin: 5px;
+  padding: 10px;
+  text-align: center;
+}
+
+.container{
+  display: flex;
+  padding: 5%;
+  margin: 10px;
+  flex-direction: column;
+  flex-wrap: wrap;
+  flex-flow: column wrap;
+  height: 200px; /* Необходимо чтобы wrap сработал */
+  width: 200px; /* Чтобы увидеть перенос, ограничиваем ширину */
+}
+  
+
+
+
+ .krec{
+  background-color: lightblue;
+  width: 30px;
+  height: 20px;
+  text-align: center; border: 1px solid black;
+ 
+}
+
+.broken-container{
+   border: 1px solid black;
+  margin: 5px;
+  padding: 5px;
+  display: flex;
+  width: 400px; /* Задаем ширину */
+  height: 300px; /* Задаем высоту для align-items и align-content */
+  flex-wrap: wrap; /* Разрешаем перенос на новые строки */
+
+  /* 1. justify-content: определяет вырвнивание вдоль главной оси */
+  justify-content: center; /* Пример: выравнивание по центру по горизонтали */
+  /* другие значения justify-content:
+     flex-start (по умолчанию), flex-end, space-between, space-around, space-evenly */
+
+  /* 2. align-items:  определяет выравнивание вдоль поперечной оси для одной строки */
+  align-items: center; /* Пример: выравнивание по центру по вертикали */
+  /* другие значения align-items:
+     flex-start, flex-end, stretch (по умолчанию), baseline */
+
+  /* 3. align-content: определяет выравнивание вдоль поперечной оси для нескольких строк */
+  align-content: space-around; /* Пример: распределяем пространство между строками */
+  /* другие значения align-content:
+     flex-start, flex-end, center, stretch (по умолчанию), space-between, space-evenly */
+}
+
+  
+
+.break{
+  background-color: aqua;
+  margin: 5px;
+  padding: 10px;
+  text-align: center;
+  width: 80px;
+  height: 50px;
+}
+.flex-container{
+   border: 1px solid black;
+  margin: 5px;
+  padding: 5px;
+  display: flex;
+  background-color: blue;
+  width: 500px; ;
+}
+
+flex-item1{
+  background-color: blue;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  flex-grow: 2;
+  flex-shrink: 2;
+  flex-basis: 100px;
+}flex-item2{
+  background-color: blue;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  flex-grow: 2;
+  flex-shrink: 2;
+  flex-basis: 100px;
+}
+flex-item3{
+  background-color: blue;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  flex-grow: 2;
+  flex-shrink: 2;
+  flex-basis: 100px;
+}
+
+.backstage {
+  display: flex;
+  width: 400;
+  height: 100;
+  border: 1px solid blueviolet;
+ 
+}
+.item1{
+ width:  50%;
+ background-color: blue;
+
+}
+ .item2{
+  flex-grow: 1;
+  background-color:brown;
+ }
+
+ .item3{
+  width: 100px;
+  background-color: aqua;
+ }
+
+ .menu-container{
+  display: flex;
+  justify-content: space-around;
+  align-items:baseline ;
+  
+  
+
+
+
+ }
+
+.card-container{
+  display: flex;
+  flex-grow: 2;
+  flex-shrink: 2;
+  flex-basis: 1 px;
+}
